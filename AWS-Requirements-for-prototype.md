@@ -1,15 +1,37 @@
+## Settings
+given the following settings in settings.py (in addition to those in settings-example.py)
+
+    # SQS settings
+    jr_sqs_region = 'eu-west-1'
+    jr_S3_monitor_queue = 'xxawsxx-incoming-queue'
+
+    # S3 settings
+    jr_S3_monitor_bucket = 'xxawsxx-drop-bucket'
+    jr_S3_NAF_bucket = 'botlite-naf-bucket'
+
+    # REST endpoint for drupal node builder
+    drupal_naf_endpoint = 'http://127.0.0.1:5000/nodes'
+
 ## S3
 
 two buckets, example names:
 
-xxawsxx-drop-bucket
-botlite-naf-bucket
+-xxawsxx-drop-bucket
+-botlite-naf-bucket
+
+configure notifications for xxawsxx-drop-bucket
+-give an event name (e.g. 'AAA Event')
+-Events ObjectCreated(All)
+-Send To : SQS Queue 
+-sqs queue: select "xxawsxx-incoming-queue"
+
+(note : https://docs.aws.amazon.com/AmazonS3/latest/dev/NotificationHowTo.html)
 
 ## IAM User
 
 ### Managed Policies
-AmazonSQSFullAccess
-SimpleWorkflowFullAccess
+-AmazonSQSFullAccess
+-SimpleWorkflowFullAccess
 
 ### Inline Policy
 
