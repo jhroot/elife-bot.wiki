@@ -12,6 +12,34 @@ given the following settings in settings.py (in addition to those in settings-ex
     # REST endpoint for drupal node builder
     drupal_naf_endpoint = 'http://127.0.0.1:5000/nodes'
 
+## SQS
+
+Create an SQS queue "xxawsxx-incoming-queue"
+
+edit policy document:
+
+    {
+      "Version": "2008-10-17",
+      "Id": "example-ID",
+      "Statement": [
+        {
+          "Sid": "",
+          "Effect": "Allow",
+          "Principal": {
+            "AWS": "*" 
+          },
+          "Action": "SQS:SendMessage",
+          "Resource": "arn:aws:sqs:eu-west-1:827129359416:xxawsxx-incoming-queue",
+          "Condition": {
+            "ArnLike": {
+              "aws:SourceArn": "arn:aws:s3:*:*:xxawsxx-drop-bucket"
+            }
+          }
+        }
+      ] 
+    }
+
+
 ## S3
 
 two buckets, example names:
