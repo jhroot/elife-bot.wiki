@@ -29,8 +29,8 @@ configure notifications for xxawsxx-drop-bucket
 ## IAM User
 
 ### Managed Policies
--AmazonSQSFullAccess
--SimpleWorkflowFullAccess
+*AmazonSQSFullAccess
+*SimpleWorkflowFullAccess
 
 ### Inline Policy
 
