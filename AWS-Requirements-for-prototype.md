@@ -20,16 +20,16 @@ two buckets, example names:
 - botlite-naf-bucket
 
 configure notifications for xxawsxx-drop-bucket
--give an event name (e.g. 'AAA Event')
--Events ObjectCreated(All)
--Send To : SQS Queue 
--sqs queue: select "xxawsxx-incoming-queue"
+- give an event name (e.g. 'AAA Event')
+- Events ObjectCreated(All)
+- Send To : SQS Queue 
+- sqs queue: select "xxawsxx-incoming-queue"
 
 ## IAM User
 
 ### Managed Policies
-    -AmazonSQSFullAccess
-    -SimpleWorkflowFullAccess
+- AmazonSQSFullAccess
+- SimpleWorkflowFullAccess
 
 ### Inline Policy
 (see explanation : https://docs.aws.amazon.com/AmazonS3/latest/dev/NotificationHowTo.html)
