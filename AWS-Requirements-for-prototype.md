@@ -14,7 +14,7 @@ SimpleWorkflowFullAccess
 ### Inline Policy
 
     {
-    "Version": "2012-10-17",
+        "Version": "2012-10-17",
         "Statement": [
             {
                 "Sid": "Stmt1430698633000",
