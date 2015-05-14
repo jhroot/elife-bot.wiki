@@ -15,8 +15,8 @@ given the following settings in settings.py (in addition to those in settings-ex
 ## S3
 
 two buckets, example names:
--xxawsxx-drop-bucket
--botlite-naf-bucket
+    -xxawsxx-drop-bucket
+    -botlite-naf-bucket
 
 configure notifications for xxawsxx-drop-bucket
 -give an event name (e.g. 'AAA Event')
@@ -24,15 +24,14 @@ configure notifications for xxawsxx-drop-bucket
 -Send To : SQS Queue 
 -sqs queue: select "xxawsxx-incoming-queue"
 
-(note : https://docs.aws.amazon.com/AmazonS3/latest/dev/NotificationHowTo.html)
-
 ## IAM User
 
 ### Managed Policies
-*AmazonSQSFullAccess
-*SimpleWorkflowFullAccess
+    -AmazonSQSFullAccess
+    -SimpleWorkflowFullAccess
 
 ### Inline Policy
+(see explanation : https://docs.aws.amazon.com/AmazonS3/latest/dev/NotificationHowTo.html)
 
     {
         "Version": "2012-10-17",
