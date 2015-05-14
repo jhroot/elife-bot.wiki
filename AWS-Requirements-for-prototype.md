@@ -16,8 +16,8 @@ given the following settings in settings.py (in addition to those in settings-ex
 
 two buckets, example names:
 
-    -xxawsxx-drop-bucket
-    -botlite-naf-bucket
+    - xxawsxx-drop-bucket
+    - botlite-naf-bucket
 
 configure notifications for xxawsxx-drop-bucket
 -give an event name (e.g. 'AAA Event')
