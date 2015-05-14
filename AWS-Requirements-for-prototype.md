@@ -1,17 +1,17 @@
-# S3
+## S3
 
 two buckets, example names:
 
 xxawsxx-drop-bucket
 botlite-naf-bucket
 
-# IAM User
+## IAM User
 
-## Managed Policies
+### Managed Policies
 AmazonSQSFullAccess
 SimpleWorkflowFullAccess
 
-## Inline Policy
+### Inline Policy
 
 `{`
     `"Version": "2012-10-17",`
