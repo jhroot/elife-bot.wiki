@@ -19,7 +19,7 @@ two buckets, example names:
 - xxawsxx-drop-bucket
 - botlite-naf-bucket
 
-configure notifications for xxawsxx-drop-bucket
+configure notifications for xxawsxx-drop-bucket:
 - give an event name (e.g. 'AAA Event')
 - Events ObjectCreated(All)
 - Send To : SQS Queue 
