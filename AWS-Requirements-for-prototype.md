@@ -80,3 +80,16 @@ configure notifications for xxawsxx-drop-bucket:
             }
         ]
     }
+
+## SWF
+
+register.py should create the required Workflow and Activity definitions. Checking in the console should include...
+
+Workflow Types:
+- NewS3File
+- ProcessXMLArticle
+
+Activity Types:
+- ConvertJATS
+- PostNAF
+- ProcessNewS3File
