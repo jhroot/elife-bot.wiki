@@ -15,7 +15,6 @@ given the following settings in settings.py (in addition to those in settings-ex
 ## S3
 
 two buckets, example names:
-
 -xxawsxx-drop-bucket
 -botlite-naf-bucket
 
