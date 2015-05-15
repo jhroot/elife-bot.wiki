@@ -12,6 +12,11 @@ given the following settings in settings.py (in addition to those in settings-ex
     # REST endpoint for drupal node builder
     drupal_naf_endpoint = 'http://127.0.0.1:5000/nodes'
 
+If you are using an AWS account with access to an existing bot instance be sure to change the domain and create this as a domain in SWF
+
+    # SWF queue settings
+	domain = "not-Publish.dev"
+
 ## SQS
 
 Create an SQS queue "xxawsxx-incoming-queue"
