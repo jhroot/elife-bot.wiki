@@ -22,6 +22,7 @@ If you are using an AWS account with access to an existing bot instance be sure 
 Create an SQS queue "xxawsxx-incoming-queue"
 
 edit policy document:
+(the number in the ARN might need to be different so copy it from the default policy shown in the console when you edit open the editor)
 
     {
       "Version": "2008-10-17",
@@ -87,6 +88,8 @@ configure notifications for xxawsxx-drop-bucket:
     }
 
 ## SWF
+
+Create a domain in SWF, e.g. "Publish.dev" or "not-Publish.dev" as specified in your settings.py above
 
 register.py should create the required Workflow and Activity definitions. Checking in the console should include...
 
