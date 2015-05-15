@@ -1,6 +1,8 @@
 ## Settings
 given the following settings in settings.py (in addition to those in settings-example.py)
 
+wherever you see a bucket name apply a prefix to make it globally unique
+
     # SQS settings
     jr_sqs_region = 'eu-west-1'
     jr_S3_monitor_queue = 'xxawsxx-incoming-queue'
@@ -72,8 +74,8 @@ configure notifications for xxawsxx-drop-bucket:
         "Version": "2012-10-17",
         "Statement": [
             {
-                "Sid": "Stmt1430698633000",
-                "Effect": "Allow"
+               
+                "Effect": "Allow",
                 "Action": [
                     "s3:*"
                 ],
