@@ -60,6 +60,8 @@ two buckets, example names:
 
 - xxawsxx-drop-bucket
 - botlite-naf-bucket
+- expanded-article-bucket
+- article-cdn-bucket
 
 configure notifications for xxawsxx-drop-bucket:
 - give an event name (e.g. 'AAA Event')
