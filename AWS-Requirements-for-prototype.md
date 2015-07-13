@@ -9,10 +9,16 @@ wherever you see a bucket name apply a prefix to make it globally unique
 
     # S3 settings
     jr_S3_monitor_bucket = 'xxawsxx-drop-bucket'
-    jr_S3_NAF_bucket = 'botlite-naf-bucket'
-
+    jr_S3_EIF_bucket = 'botlite-naf-bucket'
+    expanded_article_bucket = 'expanded-article-bucket'
+    article_cdn_bucket ='article-cdn-bucket'
+    # shouldn't need this but uploads seem to fail without. Should correspond with the s3 region
+    # hostname list here http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
+    s3_hostname = 's3-eu-west-1.amazonaws.com'
+    workflow_context_path = 'workflow-context/'
     # REST endpoint for drupal node builder
-    drupal_naf_endpoint = 'http://127.0.0.1:5000/nodes'
+
+    drupal_EIF_endpoint = 'http://127.0.0.1:5000/nodes'
 
 If you are using an AWS account with access to an existing bot instance be sure to change the domain and create this as a domain in SWF
 
