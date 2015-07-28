@@ -53,7 +53,30 @@ edit policy document:
       ] 
     }
 
+create an SQS topic e.g. "workflow-starter-topic"
+create another SQS queue e.g. "workflow-starter-queue"
+create a policy for the queue to allow to topic to add messages
 
+  {
+    "Version": "2012-10-17",
+    "Id": "arn:aws:sqs:eu-west-1:827129359416:workflow-starter-queue/SQSDefaultPolicy",
+    "Statement": [
+      {
+        "Sid": "Sid1438095447029",
+        "Effect": "Allow",
+        "Principal": {
+          "AWS": "*"
+        },
+        "Action": "SQS:SendMessage",
+        "Resource": "arn:aws:sqs:eu-west-1:827129359416:workflow-starter-queue",
+        "Condition": {
+          "StringEquals": {
+            "aws:SourceArn": "arn:aws:sns:eu-west-1:827129359416:workflow-starter-topic"
+          }
+        }
+      }
+    ]
+  }
 ## S3
 
 two buckets, example names:
