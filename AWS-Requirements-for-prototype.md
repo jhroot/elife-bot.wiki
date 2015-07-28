@@ -33,18 +33,18 @@ edit policy document:
 (the number in the ARN might need to be different so copy it from the default policy shown in the console when you edit open the editor)
 
     {
-      "Version": "2008-10-17",
-      "Id": "example-ID",
-      "Statement": [
+        "Version": "2008-10-17",
+        "Id": "example-ID",
+        "Statement": [
         {
-          "Sid": "",
-          "Effect": "Allow",
-          "Principal": {
+            "Sid": "",
+            "Effect": "Allow",
+            "Principal": {
             "AWS": "*" 
-          },
-          "Action": "SQS:SendMessage",
-          "Resource": "arn:aws:sqs:eu-west-1:827129359416:xxawsxx-incoming-queue",
-          "Condition": {
+        },
+        "Action": "SQS:SendMessage",
+        "Resource": "arn:aws:sqs:eu-west-1:827129359416:xxawsxx-incoming-queue",
+        "Condition": {
             "ArnLike": {
               "aws:SourceArn": "arn:aws:s3:*:*:xxawsxx-drop-bucket"
             }
@@ -57,7 +57,7 @@ create an SQS topic e.g. "workflow-starter-topic"
 create another SQS queue e.g. "workflow-starter-queue"
 create a policy for the queue to allow to topic to add messages
 
-   {
+    {
       "Version": "2012-10-17",
       "Id": "arn:aws:sqs:eu-west-1:827129359416:workflow-starter-queue/SQSDefaultPolicy",
       "Statement": [
